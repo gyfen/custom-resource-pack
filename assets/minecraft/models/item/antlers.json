@@ -1,0 +1,210 @@
+{
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"texture_size": [32, 32],
+	"textures": {
+		"10": "item/antlers",
+		"particle": "item/antlers"
+		
+	},
+	"elements": [
+		{
+			"name": "antler_base_l",
+			"from": [1, 22, 7],
+			"to": [4, 24, 9],
+			"rotation": {"angle": -5, "axis": "z", "origin": [1, 22, 7]},
+			"faces": {
+				"north": {"uv": [2, 7.5, 3.5, 8.5], "texture": "#10"},
+				"east": {"uv": [8, 8, 9, 9], "texture": "#10"},
+				"south": {"uv": [0, 8, 1.5, 9], "texture": "#10"},
+				"west": {"uv": [1.5, 8.5, 2.5, 9.5], "texture": "#10"},
+				"up": {"uv": [8, 0, 9.5, 1], "texture": "#10"},
+				"down": {"uv": [8, 1, 9.5, 2], "texture": "#10"}
+			}
+		},
+		{
+			"name": "antler_back_branch_l",
+			"from": [0, 22, 9],
+			"to": [2, 24, 14],
+			"rotation": {"x": -15, "y": -12.5, "z": 0, "origin": [0, 22, 9]},
+			"faces": {
+				"north": {"uv": [2.5, 8.5, 3.5, 9.5], "texture": "#10"},
+				"east": {"uv": [3.5, 0, 6, 1], "texture": "#10"},
+				"south": {"uv": [8.5, 5, 9.5, 6], "texture": "#10"},
+				"west": {"uv": [3.5, 1, 6, 2], "texture": "#10"},
+				"up": {"uv": [4, 4, 5, 6.5], "texture": "#10"},
+				"down": {"uv": [5, 4, 6, 6.5], "texture": "#10"}
+			}
+		},
+		{
+			"name": "antler_back_tip_l",
+			"from": [-1, 24, 12],
+			"to": [1, 29, 14],
+			"rotation": {"angle": 0, "axis": "y", "origin": [-1, 24, 12]},
+			"faces": {
+				"north": {"uv": [0, 5.5, 1, 8], "texture": "#10"},
+				"east": {"uv": [1, 5.5, 2, 8], "texture": "#10"},
+				"south": {"uv": [6, 0, 7, 2.5], "texture": "#10"},
+				"west": {"uv": [6, 2.5, 7, 5], "texture": "#10"},
+				"up": {"uv": [8.5, 6, 9.5, 7], "texture": "#10"},
+				"down": {"uv": [0, 9, 1, 10], "texture": "#10"}
+			}
+		},
+		{
+			"name": "antler_front_branch_l",
+			"from": [0, 22, 2],
+			"to": [2, 24, 9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 22, 2]},
+			"faces": {
+				"north": {"uv": [3.5, 9, 4.5, 10], "texture": "#10"},
+				"east": {"uv": [0, 0, 3.5, 1], "texture": "#10"},
+				"south": {"uv": [4.5, 9, 5.5, 10], "texture": "#10"},
+				"west": {"uv": [0, 1, 3.5, 2], "texture": "#10"},
+				"up": {"uv": [0, 2, 1, 5.5], "texture": "#10"},
+				"down": {"uv": [1, 2, 2, 5.5], "texture": "#10"}
+			}
+		},
+		{
+			"name": "antler_front_tip_l",
+			"from": [0.5, 23, 4],
+			"to": [1.5, 27, 5],
+			"rotation": {"angle": -45, "axis": "x", "origin": [0.5, 23, 4]},
+			"faces": {
+				"north": {"uv": [5.5, 2, 6, 4], "texture": "#10"},
+				"east": {"uv": [1, 9, 1.5, 11], "texture": "#10"},
+				"south": {"uv": [5.5, 9, 6, 11], "texture": "#10"},
+				"west": {"uv": [8, 9, 8.5, 11], "texture": "#10"},
+				"up": {"uv": [3.5, 7.5, 4, 8], "texture": "#10"},
+				"down": {"uv": [1.5, 8, 2, 8.5], "texture": "#10"}
+			}
+		},
+		{
+			"name": "antler_base_r",
+			"from": [12, 22, 7],
+			"to": [15, 24, 9],
+			"rotation": {"angle": 5, "axis": "z", "origin": [15, 22, 7]},
+			"faces": {
+				"north": {"uv": [8, 2, 9.5, 3], "texture": "#10"},
+				"east": {"uv": [9, 8, 10, 9], "texture": "#10"},
+				"south": {"uv": [8, 3, 9.5, 4], "texture": "#10"},
+				"west": {"uv": [8.5, 9, 9.5, 10], "texture": "#10"},
+				"up": {"uv": [8, 4, 9.5, 5], "texture": "#10"},
+				"down": {"uv": [8, 7, 9.5, 8], "texture": "#10"}
+			}
+		},
+		{
+			"name": "antler_back_branch_r",
+			"from": [14, 22, 9],
+			"to": [16, 24, 14],
+			"rotation": {"x": -15, "y": 12.5, "z": 0, "origin": [16, 22, 9]},
+			"faces": {
+				"north": {"uv": [9.5, 0, 10.5, 1], "texture": "#10"},
+				"east": {"uv": [6, 5, 8.5, 6], "texture": "#10"},
+				"south": {"uv": [9.5, 1, 10.5, 2], "texture": "#10"},
+				"west": {"uv": [6, 6, 8.5, 7], "texture": "#10"},
+				"up": {"uv": [4, 6.5, 5, 9], "texture": "#10"},
+				"down": {"uv": [5, 6.5, 6, 9], "texture": "#10"}
+			}
+		},
+		{
+			"name": "antler_back_tip_r",
+			"from": [15, 24, 12],
+			"to": [17, 29, 14],
+			"rotation": {"angle": 0, "axis": "y", "origin": [17, 24, 12]},
+			"faces": {
+				"north": {"uv": [7, 0, 8, 2.5], "texture": "#10"},
+				"east": {"uv": [7, 2.5, 8, 5], "texture": "#10"},
+				"south": {"uv": [6, 7, 7, 9.5], "texture": "#10"},
+				"west": {"uv": [7, 7, 8, 9.5], "texture": "#10"},
+				"up": {"uv": [1.5, 9.5, 2.5, 10.5], "texture": "#10"},
+				"down": {"uv": [9.5, 2, 10.5, 3], "texture": "#10"}
+			}
+		},
+		{
+			"name": "antler_front_branch_r",
+			"from": [14, 22, 2],
+			"to": [16, 24, 9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [16, 22, 2]},
+			"faces": {
+				"north": {"uv": [2.5, 9.5, 3.5, 10.5], "texture": "#10"},
+				"east": {"uv": [2, 2, 5.5, 3], "texture": "#10"},
+				"south": {"uv": [9.5, 3, 10.5, 4], "texture": "#10"},
+				"west": {"uv": [2, 3, 5.5, 4], "texture": "#10"},
+				"up": {"uv": [2, 4, 3, 7.5], "texture": "#10"},
+				"down": {"uv": [3, 4, 4, 7.5], "texture": "#10"}
+			}
+		},
+		{
+			"name": "antler_front_tip_r",
+			"from": [14.5, 23, 4],
+			"to": [15.5, 27, 5],
+			"rotation": {"angle": -45, "axis": "x", "origin": [15.5, 23, 4]},
+			"faces": {
+				"north": {"uv": [9.5, 4, 10, 6], "texture": "#10"},
+				"east": {"uv": [6, 9.5, 6.5, 11.5], "texture": "#10"},
+				"south": {"uv": [9.5, 6, 10, 8], "texture": "#10"},
+				"west": {"uv": [6.5, 9.5, 7, 11.5], "texture": "#10"},
+				"up": {"uv": [3.5, 8, 4, 8.5], "texture": "#10"},
+				"down": {"uv": [3.5, 8.5, 4, 9], "texture": "#10"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"translation": [0, -6.5, 0],
+			"scale": [0.45, 0.45, 0.45]
+		},
+		"thirdperson_lefthand": {
+			"translation": [0, -6.5, 0],
+			"scale": [0.45, 0.45, 0.45]
+		},
+		"firstperson_righthand": {
+			"translation": [0, -5.25, 0],
+			"scale": [0.45, 0.45, 0.45]
+		},
+		"firstperson_lefthand": {
+			"translation": [0, 5.25, 0],
+			"scale": [0.45, 0.45, 0.45]
+		},
+		"ground": {
+			"translation": [0, -16, 0]
+		},
+		"gui": {
+			"translation": [0, -14, 0],
+			"scale": [0.77, 0.77, 0.77]
+		},
+		"head": {
+			"translation": [0, -19.75, 0],
+			"scale": [1.5, 1.5, 1.5]
+		},
+		"fixed": {
+			"rotation": [-90, -180, 0],
+			"translation": [0, 0, 25],
+			"scale": [1.81, 1.81, 1.81]
+		}
+	},
+	"groups": [
+		{
+			"name": "antlers",
+			"origin": [0.5, 23, 4],
+			"scope": 0,
+			"color": 0,
+			"children": [
+				{
+					"name": "antler_l",
+					"origin": [0.5, 23, 4],
+					"scope": 0,
+					"color": 0,
+					"children": [0, 1, 2, 3, 4]
+				},
+				{
+					"name": "antler_r",
+					"origin": [15.5, 23, 4],
+					"scope": 0,
+					"color": 0,
+					"children": [5, 6, 7, 8, 9]
+				}
+			]
+		}
+	]
+}
