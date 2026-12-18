@@ -1,0 +1,18 @@
+{
+  "music_disc.bitsi_islet": {
+    "sounds": [
+      {
+        "name": "minecraft_custom_music_pack:music_disc/bitsi_islet",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.twistee_island": {
+    "sounds": [
+      {
+        "name": "minecraft_custom_music_pack:music_disc/twistee_island",
+        "stream": true
+      }
+    ]
+  }
+}
